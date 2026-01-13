@@ -1,2 +1,2 @@
-Ticker,Shares,Price
-MSOS,3.17886,5.00
+Ticker,Shares,Price,AssetType,Sector,Dividend
+MSOS,3.17886,5.00,ETF,CannabisHealth,No

@@ -1,0 +1,6 @@
+Ticker,AssetType,Sector,Dividend
+VOO,ETF,Blend,Yes
+VTI,ETF,Blend,Yes
+QQQ,ETF,Blend,Yes
+XLV,ETF,Healthcare,Yes
+AAPL,Stock,Technology,No
